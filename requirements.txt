@@ -1,0 +1,11 @@
+# Production dependencies
+Flask==3.0.0
+gunicorn==21.2.0
+cryptography==41.0.7
+Flask-WTF==1.2.1
+WTForms==3.1.1
+
+# Testing dependencies
+pytest==7.4.3
+hypothesis==6.92.1
+pytest-cov==4.1.0

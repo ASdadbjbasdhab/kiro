@@ -1,0 +1,99 @@
+[
+  {
+    "id": "kiro_2c4e7917c21d48cfa45e701a6fcab387",
+    "email": "protoncodex000@protonmail.com",
+    "user_id": "d-9067c98495.f41894a8-1001-7051-f276-a6682595950b",
+    "login_provider": "Github",
+    "access_token": "aoaAAAAAGn-9Xggt_rxXk_1uE5zrZ_t-9TP8g3O1_OnOs_6bVFP1wbBefewmjACHwHKt3MVgjqBDYiTuPER6vdExkBkc0:MGUCMGpl4od0DK+jYvdKXTtfw8LPaVLFZsQAq8eFMZ5lco5ISA/LN03vtF2K+z27MQXgoQIxAPg8L5Jyl92Z371+4IolUI7taAlXv8afnLyDmhdZQKgrSHg9pYQF8dDp7kYJDuEfMQ",
+    "refresh_token": "aorAAAAAGpsVyoq3FO-TvHsbINRbPptUqEkPe3YYVcj8fmQbgUqGnbALDCoI5jT2ECZBjrpaxIFiGQj3AfNb6IJvwBkc0:MGYCMQDY8Vs0Q1K85op/a7M4cMySqvql27nTqKMS2kEYQqDvYKtq20cDK0Fbdv1hdWGvd7MCMQCMxkYP2JljA+T/UGVjPWqlExwFxfaK7SEpz1D/b9duhUjuUrSDUH0yDpJ2gH/V5R0",
+    "token_type": "Bearer",
+    "expires_at": 1778316664,
+    "login_hint": "protoncodex000@protonmail.com",
+    "plan_name": "KIRO FREE",
+    "plan_tier": "Q_DEVELOPER_STANDALONE_FREE",
+    "credits_total": 50.0,
+    "credits_used": 0.0,
+    "bonus_total": 500.0,
+    "bonus_used": 0.0,
+    "usage_reset_at": 1780272000,
+    "bonus_expire_days": 24,
+    "kiro_auth_token_raw": {
+      "accessToken": "aoaAAAAAGn-9Xggt_rxXk_1uE5zrZ_t-9TP8g3O1_OnOs_6bVFP1wbBefewmjACHwHKt3MVgjqBDYiTuPER6vdExkBkc0:MGUCMGpl4od0DK+jYvdKXTtfw8LPaVLFZsQAq8eFMZ5lco5ISA/LN03vtF2K+z27MQXgoQIxAPg8L5Jyl92Z371+4IolUI7taAlXv8afnLyDmhdZQKgrSHg9pYQF8dDp7kYJDuEfMQ",
+      "authMethod": "social",
+      "email": "protoncodex000@protonmail.com",
+      "expiresAt": "2026-05-09T08:51:04.292207900+00:00",
+      "expiresIn": 3600,
+      "loginHint": "protoncodex000@protonmail.com",
+      "loginProvider": "Github",
+      "login_hint": "protoncodex000@protonmail.com",
+      "login_option": "github",
+      "profileArn": "arn:aws:codewhisperer:us-east-1:699475941385:profile/EHGA3GRVQMUK",
+      "provider": "Github",
+      "refreshToken": "aorAAAAAGpsVyoq3FO-TvHsbINRbPptUqEkPe3YYVcj8fmQbgUqGnbALDCoI5jT2ECZBjrpaxIFiGQj3AfNb6IJvwBkc0:MGYCMQDY8Vs0Q1K85op/a7M4cMySqvql27nTqKMS2kEYQqDvYKtq20cDK0Fbdv1hdWGvd7MCMQCMxkYP2JljA+T/UGVjPWqlExwFxfaK7SEpz1D/b9duhUjuUrSDUH0yDpJ2gH/V5R0",
+      "tokenType": "Bearer",
+      "userId": "d-9067c98495.f41894a8-1001-7051-f276-a6682595950b",
+      "user_id": "d-9067c98495.f41894a8-1001-7051-f276-a6682595950b"
+    },
+    "kiro_profile_raw": {
+      "arn": "arn:aws:codewhisperer:us-east-1:699475941385:profile/EHGA3GRVQMUK",
+      "name": "Github"
+    },
+    "kiro_usage_raw": {
+      "daysUntilReset": 0,
+      "limits": [],
+      "nextDateReset": 1780272000.0,
+      "overageConfiguration": {
+        "overageLimit": null,
+        "overageStatus": "DISABLED"
+      },
+      "subscriptionInfo": {
+        "overageCapability": "OVERAGE_INCAPABLE",
+        "subscriptionManagementTarget": "PURCHASE",
+        "subscriptionTitle": "KIRO FREE",
+        "type": "Q_DEVELOPER_STANDALONE_FREE",
+        "upgradeCapability": "UPGRADE_CAPABLE"
+      },
+      "totalUsage": null,
+      "usageBreakdown": null,
+      "usageBreakdownList": [
+        {
+          "bonuses": [],
+          "currency": "USD",
+          "currentOverages": 0,
+          "currentOveragesWithPrecision": 0.0,
+          "currentUsage": 0,
+          "currentUsageWithPrecision": 0.0,
+          "displayName": "Credit",
+          "displayNamePlural": "Credits",
+          "freeTrialInfo": {
+            "currentUsage": 0,
+            "currentUsageWithPrecision": 0.0,
+            "freeTrialExpiry": 1780301099.472,
+            "freeTrialStatus": "ACTIVE",
+            "usageLimit": 500,
+            "usageLimitWithPrecision": 500.0
+          },
+          "nextDateReset": 1780272000.0,
+          "overageCap": 10000,
+          "overageCapWithPrecision": 10000.0,
+          "overageCharges": 0.0,
+          "overageRate": 0.04,
+          "resourceType": "CREDIT",
+          "unit": "INVOCATIONS",
+          "usageLimit": 50,
+          "usageLimitWithPrecision": 50.0
+        }
+      ],
+      "userInfo": {
+        "email": "protoncodex000@protonmail.com",
+        "userId": "d-9067c98495.f41894a8-1001-7051-f276-a6682595950b"
+      }
+    },
+    "status": "normal",
+    "quota_query_last_error": "刷新 Kiro 登录态失败: Kiro refreshToken 接口失败: Kiro refreshToken 接口返回异常: status=429 Too Many Requests, body_len=56",
+    "quota_query_last_error_at": 1778313662811,
+    "usage_updated_at": 1778313065,
+    "created_at": 1777709100,
+    "last_used": 1778313065
+  }
+]
